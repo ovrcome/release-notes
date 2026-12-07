@@ -12,6 +12,14 @@ This file contains public release notes for oVRcome's Server Software, which inc
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.11.0] - 2026-12-07 - Clinician Portal Improvements
+
+### Added
+
+- Allow recording a client’s goal and triggers.
+- New modal for adding a client, allowing adding primary condition, goal and triggers.
+- Receive recommended videos for clients.
+
 ## [3.10.15] - 2026-12-02 - Clinician Portal Improvements
 
 ### Fixed

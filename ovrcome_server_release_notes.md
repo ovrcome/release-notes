@@ -12,6 +12,17 @@ This file contains public release notes for oVRcome's Server Software, which inc
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.11.2] - 2026-12-09 - Clinician Portal Improvements
+
+### Fixed
+
+- Fix error when onboarding as an invited clinician, when a client already exists with the same email address.
+- Fix some small frontend JS errors.
+
+### Added
+
+- Add admin pages for viewing any type of user and resetting MFA details.
+
 ## [3.11.1] - 2026-12-07 - Clinician Portal Improvements
 
 ### Updated

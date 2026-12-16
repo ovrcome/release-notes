@@ -12,6 +12,20 @@ This file contains public release notes for oVRcome's Server Software, which inc
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.13.1] - 2026-12-16 - Clinician Portal Improvements
+
+### Fixed
+
+- Fix bug causing empty client goal records to be created.
+- Fix error logging in when duplicate client invites exist for a user.
+- Fix harmless error entering full screen VR.
+- Fix harmless error clicking on a content request published video.
+- Fix error from invalid content request id in URL.
+
+### Changed
+
+- Show client names by default for new registrations.
+
 ## [3.13.0] - 2026-12-10 - Content Request AI Previews
 
 ### Updated
